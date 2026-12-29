@@ -15,13 +15,13 @@
   <meta property="og:description" content="现在大家用的都是那几家模型，真正有区别的是你带给模型的笔记、工具、检查脚本和踩过的坑。年底盘了盘今年做开源编译器开发时攒下的一点东西。">
   <meta property="og:url" content="https://algebra84.github.io/2026/12/29/digital-assets/">
   <meta property="og:site_name" content="红桃六的博客屋">
-  <meta property="og:image" content="https://algebra84.github.io/images/digital-assets/01-compound-loop.jpg">
+  <meta property="og:image" content="https://algebra84.github.io/images/digital-assets/01-compound-loop.jpg?v=2">
   <meta property="article:published_time" content="2026-12-29T15:00:00+08:00">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="今年用 AI 干活，真正留下来的是什么">
   <meta name="twitter:description" content="现在大家用的都是那几家模型，真正有区别的是你带给模型的笔记、工具、检查脚本和踩过的坑。">
-  <meta name="twitter:image" content="https://algebra84.github.io/images/digital-assets/01-compound-loop.jpg">
+  <meta name="twitter:image" content="https://algebra84.github.io/images/digital-assets/01-compound-loop.jpg?v=2">
 
   <style>
     :root {
@@ -189,16 +189,15 @@
       max-width: 600px;
       height: auto;
       margin: 0 auto;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      box-shadow: 0 4px 18px rgba(30, 36, 43, 0.05);
+      border-radius: 10px;
+      border: 1px solid rgba(229, 223, 213, 0.7);
       background: var(--bg);
       cursor: zoom-in;
       transition: transform 0.18s ease, box-shadow 0.18s ease;
     }
 
     .article-body figure img:hover {
-      box-shadow: 0 8px 26px rgba(30, 36, 43, 0.09);
+      box-shadow: 0 4px 16px rgba(30, 36, 43, 0.06);
     }
 
     .article-body figcaption {
@@ -350,8 +349,8 @@
         <p>我现在基本按六步跑：干活、记录、巡检、裁决、改动、验证。</p>
 
         <figure>
-          <img src="/images/digital-assets/01-compound-loop.jpg" alt="从单利到复利：工具的六步进化循环" loading="eager">
-          <figcaption>图 1：工具的六步进化循环（点击图片可放大查看）</figcaption>
+          <img src="/images/digital-assets/01-compound-loop.jpg?v=2" alt="日常跑工具的六步循环" loading="eager">
+          <figcaption>图 1：日常跑工具的六步循环（点图可放大）</figcaption>
         </figure>
 
         <p>平时照常用工具跑真实的编译器开发任务，后台脚本记下每次运行的开销、报错，还有我手动改过的地方。隔一阵子让 agent 翻一遍日志，专挑重复出现的浪费和低级错误。</p>
@@ -377,8 +376,8 @@
         <p>一条经验大概有四个去处：留在聊天窗口里、放进 agent 的记忆、写成文字规则、做成脚本和测试。越往后越稳当。文字规则起不起作用，全看模型当次读没读到、记没记住、听不听话；脚本跑多少遍都一样。所以我现在有个习惯：同一个问题要我纠正第二次，先想能不能写个脚本拦住。写成了，就把原来那条文字规则删掉，只把真需要判断的事留给文字。</p>
 
         <figure>
-          <img src="/images/digital-assets/02-correction-ladder.jpg" alt="把每次纠偏往上推一层：从对话到脚本与测试" loading="lazy">
-          <figcaption>图 2：把纠偏一步步往上推，确定的事交给代码</figcaption>
+          <img src="/images/digital-assets/02-correction-ladder.jpg?v=2" alt="同一条经验的四个去处，越往后越稳当" loading="lazy">
+          <figcaption>图 2：一条经验的四个去处，越往后越稳当</figcaption>
         </figure>
 
         <p>三个踩过的坑：</p>
