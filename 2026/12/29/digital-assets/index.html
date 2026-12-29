@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-transform">
+  <meta http-equiv="Cache-Control" content="no-siteapp">
+  <title>AI 时代，攒下自己的数字资产，让时间产生复利 | 红桃六的博客屋</title>
+  <meta name="description" content="大家租的都是同一批模型，真正拉开差距的，是你攒下的笔记、工具、检查脚本和踩过的坑。聊完就关窗口只是开销，让工具越用越好用才算复利。">
+  <meta name="author" content="红桃六">
+  <link rel="canonical" href="https://algebra84.github.io/2026/12/29/digital-assets/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI 时代，攒下自己的数字资产，让时间产生复利">
+  <meta property="og:description" content="大家租的都是同一批模型，真正拉开差距的，是你攒下的笔记、工具、检查脚本和踩过的坑。聊完就关窗口只是开销，让工具越用越好用才算复利。">
+  <meta property="og:url" content="https://algebra84.github.io/2026/12/29/digital-assets/">
+  <meta property="og:site_name" content="红桃六的博客屋">
+  <meta property="og:image" content="https://algebra84.github.io/images/digital-assets/01-compound-loop.jpg">
+  <meta property="article:published_time" content="2026-12-29T15:00:00+08:00">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI 时代，攒下自己的数字资产，让时间产生复利">
+  <meta name="twitter:description" content="大家租的都是同一批模型，真正拉开差距的，是你攒下的笔记、工具、检查脚本和踩过的坑。">
+  <meta name="twitter:image" content="https://algebra84.github.io/images/digital-assets/01-compound-loop.jpg">
+
+  <style>
+    :root {
+      --bg: #F8F6F1;
+      --surface: #FFFDF9;
+      --ink: #1E242B;
+      --ink-body: #2C333B;
+      --muted: #66707A;
+      --border: #E5DFD5;
+      --slate: #3A5A78;
+      --accent: #C4653A;
+      --accent-soft: rgba(196, 101, 58, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink-body);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+        "Microsoft YaHei", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif;
+      font-size: 16.5px;
+      line-height: 1.88;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .topbar {
+      border-bottom: 1px solid var(--border);
+      background: rgba(248, 246, 241, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .topbar-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 13px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 14px;
+    }
+
+    .topbar a {
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .topbar a:hover {
+      color: var(--ink);
+    }
+
+    .brand {
+      font-weight: 600;
+      color: var(--ink) !important;
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+    }
+
+    .article-shell {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 22px 72px;
+    }
+
+    .article-header {
+      margin-bottom: 36px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .article-kicker {
+      display: inline-block;
+      font-size: 12.5px;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+      font-weight: 500;
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: 28px;
+      line-height: 1.38;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .article-meta {
+      font-size: 13.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+    }
+
+    .article-body p {
+      margin: 0 0 1.25em;
+      text-align: left;
+      word-break: break-word;
+    }
+
+    .article-body h2 {
+      margin: 2.3em 0 0.9em;
+      padding-left: 12px;
+      border-left: 3px solid var(--accent);
+      font-size: 20px;
+      line-height: 1.4;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .article-body strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .article-body ul,
+    .article-body ol {
+      margin: 0.6em 0 1.4em;
+      padding-left: 1.45em;
+    }
+
+    .article-body li {
+      margin-bottom: 0.65em;
+      padding-left: 2px;
+    }
+
+    .article-body li::marker {
+      color: var(--slate);
+      font-weight: 600;
+    }
+
+    .article-body figure {
+      margin: 1.9em 0 2.1em;
+      padding: 0;
+      text-align: center;
+    }
+
+    .article-body figure img {
+      display: block;
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      margin: 0 auto;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 18px rgba(30, 36, 43, 0.05);
+      background: var(--bg);
+      cursor: zoom-in;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .article-body figure img:hover {
+      box-shadow: 0 8px 26px rgba(30, 36, 43, 0.09);
+    }
+
+    .article-body figcaption {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .article-end {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .article-end a {
+      color: var(--slate);
+      text-decoration: none;
+    }
+
+    .article-end a:hover {
+      text-decoration: underline;
+    }
+
+    /* Lightbox for tapping/clicking diagrams */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 24, 29, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      z-index: 100;
+      cursor: zoom-out;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 92vh;
+      border-radius: 8px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+      background: var(--bg);
+    }
+
+    @media (max-width: 600px) {
+      body {
+        font-size: 16px;
+        line-height: 1.85;
+      }
+
+      .topbar-inner {
+        padding: 12px 18px;
+      }
+
+      .article-shell {
+        padding: 28px 18px 56px;
+      }
+
+      h1 {
+        font-size: 23px;
+        line-height: 1.38;
+      }
+
+      .article-body h2 {
+        font-size: 18.5px;
+        margin-top: 2em;
+      }
+
+      .article-body figure {
+        margin: 1.5em -4px 1.8em;
+      }
+
+      .article-body figure img {
+        border-radius: 10px;
+      }
+    }
+
+    @media print {
+      .topbar,
+      .lightbox {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+        font-size: 11pt;
+      }
+      .article-shell {
+        max-width: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">← 红桃六的博客屋</a>
+      <nav class="nav-links" aria-label="站点导航">
+        <a href="/">首页</a>
+        <a href="/archives/">归档</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <article itemscope itemtype="http://schema.org/Article">
+      <header class="article-header">
+        <span class="article-kicker">2026 年终随记</span>
+        <h1 itemprop="headline">AI 时代，攒下自己的数字资产，让时间产生复利</h1>
+        <div class="article-meta">
+          <span>作者：<span itemprop="author">红桃六</span></span>
+          <time itemprop="datePublished" datetime="2026-12-29T15:00:00+08:00">2026 年 12 月 29 日</time>
+          <span>约 5 分钟阅读</span>
+        </div>
+      </header>
+
+      <div class="article-body" itemprop="articleBody">
+        <p>现在大家租的都是同一批模型，价格差不多，明年模型升级，所有人也跟着一起受益。所以真正拉开差距的，早就不是谁手里的模型更强。</p>
+
+        <p>真正不同的，是你带给它的东西：你的笔记、工具、检查脚本，还有以前踩过的坑。我管这些叫“数字资产”。年底闲下来，整理了一下自己这一年怎么攒这些东西、怎么让它们越用越值钱。里面的例子，都来自我平时做开源编译器开发的一些实际折腾。</p>
+
+        <h2>聊完就关窗口，那只是开销</h2>
+
+        <p>很多人用 AI 的日常大概都是这样：交代一遍背景，让它干活，中间改它两次错，结果不错，满意地关掉窗口。第二天遇到类似的事，背景重新交代一遍，那两个错再改一遍。</p>
+
+        <p>活是干完了，但你花在解释和纠偏上的时间，全白烧掉了。</p>
+
+        <p>什么时候这些时间才算沉淀成“资产”？我自己定了四条简单的标准：</p>
+
+        <ol>
+          <li>离了我也能跑。换一个从来没见过这个问题的 AI，直接拿过去就能上手用。</li>
+          <li>能验证真假。脚本要有测试，笔记要有数据、日期和出处。</li>
+          <li>换模型也能接着用。纯文本、脚本和测试都具备这个特性。光过去这一个月，就有三家不同的模型跑过我这套工具，模型换来换去，工具和笔记一直都在。</li>
+          <li>越用越好用。最后这一条最容易被忽略。</li>
+        </ol>
+
+        <h2>单利和复利的区别</h2>
+
+        <p>写个脚本，每次跑能省 10 分钟，跑 100 次就省了 1000 分钟。这当然有用，但它只是单利——第 100 次跑省下的时间，和第 1 次一模一样。</p>
+
+        <p>想要复利，收益必须滚回本金里。落到工具上，无非两件事：</p>
+
+        <ul>
+          <li>用工具的过程会留下记录，拿这些记录反过来改工具；</li>
+          <li>攒下一个资产后，做下一个资产的成本更低。</li>
+        </ul>
+
+        <p>举个我自己的例子。前阵子我想算清楚手里六个常用工具每次跑下来到底花多少钱，随手写了个小脚本去统计。后来这个小脚本干脆扩成了所有工具的统一记录器。翻它的记录时，好几个工具的毛病立刻露出来了；更巧的是，查账的时候顺带发现记录器自己也漏算了一块开销，于是连它自己也一起修好了。最初只是想算清一笔账，最后成了所有工具都能跟着沾光的东西。</p>
+
+        <h2>复利是怎么滚起来的</h2>
+
+        <p>我现在跑通了一套六步循环：<strong>干活 → 记录 → 巡检 → 裁决 → 改动 → 验证</strong>。</p>
+
+        <figure>
+          <img src="/images/digital-assets/01-compound-loop.jpg" alt="从单利到复利：工具的六步进化循环" loading="eager">
+          <figcaption>图 1：工具的六步进化循环（点击图片可放大查看）</figcaption>
+        </figure>
+
+        <p>具体来说：先照常拿工具<strong>干活</strong>，跑真实任务；用脚本自动<strong>记录</strong>每一次运行花了多少成本、哪里报错、我手动改了什么；隔一阵子让 AI 去<strong>巡检</strong>这些日志，专找反复出现的浪费和低级错误；每条问题都要过一遍<strong>裁决</strong>门槛——是不是出现过好几次、原因现在还在不在、改完会不会把质量改差；达标了才动手<strong>改动</strong>工具，并且补上对应的测试；最后换另一家厂商的模型来<strong>验证</strong>把关，避免同一套模型看不出自己的盲区。</p>
+
+        <p>干活的时候往往顾不上回头看，但把日志摊开，很多隐形损耗一眼就能看到：</p>
+
+        <ul>
+          <li>一个清理工具报错只说“被某个进程占用”，不说具体是哪个。39 次运行里，有 14 次 AI 都在那自己翻来覆去手工排查。改成直接打印进程名，省事多了。</li>
+          <li>还是这个工具，有 8 次跑着跑着停下来问我意见，8 次我的回答都是“是”。后来改成它自己先检查条件，只有真过不去才来问我。</li>
+          <li>另一个工具在 9 次运行里，有 5 次都在问分支该放哪，其实规则里早写清楚了。最离谱的一次，这个问题干等了我 17 个多小时。现在直接按规则走，不再打扰人。</li>
+          <li>我有三个每日信息汇总，以前每次运行都要让模型临时现写一遍解析代码。换成固定脚本后，拿同等级的报告对比，单次成本直接降了近四成（38%）。</li>
+          <li>复盘 16 次修 bug 任务，评审一共揪出 70 个真问题，没想到其中 37 个出在新写的测试用例上，而不是修复代码本身。于是直接给写代码的流程加了一份测试自查清单。</li>
+        </ul>
+
+        <p>拆开看，没有哪一条是什么惊天大发现，全都是以前默默交过一遍又一遍的小学费。拔掉一次，往后每一次运行都更省心一点。</p>
+
+        <h2>把纠偏尽量写成代码</h2>
+
+        <p>攒资产最值钱的原材料，其实就是你平时随手改掉的那些错。每一次纠偏，都在精准标出模型的默认习惯和你的标准之间差在哪。</p>
+
+        <p>一条经验有四个去处：留在聊天窗口里、记进长期记忆、写成文字规则，或者做成脚本和测试。越往后，越不容易忘。文字规则靠的是模型刚好读到、正好记住、还愿意照做；脚本不一样，跑一千次都是一模一样的动作。</p>
+
+        <figure>
+          <img src="/images/digital-assets/02-correction-ladder.jpg" alt="把每次纠偏往上推一层：从对话到脚本与测试" loading="lazy">
+          <figcaption>图 2：把纠偏一步步往上推，确定的事交给代码</figcaption>
+        </figure>
+
+        <p>我踩过的三个坑就是这么填上的：</p>
+
+        <ul>
+          <li>有个编译脚本，明明编失败了却返回成功。一开始我在提示词里加了条规矩：“每次一定要去看完整日志”。后来想明白了，直接改脚本，失败就老老实实报错退出。</li>
+          <li>有一次回复代码评审邮件，抄送漏掉了开源邮件列表，只发给了个人。现在起草回复的工具里加了硬校验：收件人里要是没有邮件列表，连草稿都不让生成。</li>
+          <li>跑大规模回归测试，总会碰上几个已知的随机抖动。把这些已知项维护进结果分析脚本的白名单后，以后谁也不用对着它们重复排查了。</li>
+        </ul>
+
+        <p>所以现在我有个习惯：同一个毛病如果让我纠正了第二次，就先问一句——这事能不能用脚本检查？能的话，立刻写成代码，顺手把对应的文字规则删掉。只有真正需要靠人或模型做判断的事，才留给文字。</p>
+
+        <h2>顺手捡到的东西，别扔</h2>
+
+        <p>干一件事的时候，经常会顺带撞见另一个问题。如果手头没有地方专门收着，转身就忘了。</p>
+
+        <p>我专门留了一份清单，记录平时查别的问题时顺手撞见的编译器毛病，现在攒了十几条，每条都写清了根因和最小复现条件。里面有的已经对应上了公开问题单，有的在维护分支里也顺手修掉了。要是没记下来，下回碰到还得从头再踩一遍。</p>
+
+        <p>做大一点的调研也一样。八月份我做过两次小范围调研，看开源社区在当前开发周期里新增了哪些优化改动；到十二月再把整个周期七千多次提交全量过一遍时，并没有从零开始，而是把前两次的结论挨条复核，顺便把当时看走眼的地方也标了出来。哪怕旧结论有一部分是错的，也值得留着——只要下一次能拿它当参照去核对。</p>
+
+        <p>还有一次是对社区里两千多条没人认领的陈年公开 bug 做摸底，拿脚本在最新编译器上批量重跑了一遍：一千二百多条依然能复现，近四百条其实早就随着代码演进自然好了。这组数字过几个月肯定会过期，但跑出这组数字的脚本还在，下次盘点直接复用就行。</p>
+
+        <h2>资产也会折旧，得定期做减法</h2>
+
+        <p>笔记放久了一定会过期。前阵子大扫除，翻出七条记录还标着“待合入”，其实补丁早就进主线了。临时绕过方案常常比 bug 本身活得还长；上一代模型离不开的保姆级规则，换到新一代模型手里就成了纯噪音。</p>
+
+        <p>更现实的是，东西囤太多是真的花钱。我抽样看过 74 次运行记录，83% 的成本花在让模型读上下文，真正生成输出只占 17%。塞进上下文里的每一句话，往后每次调用都得替它买单。</p>
+
+        <p>所以笔记和规则必须定期清理：重复的合并，拿不准的旧结论去核对一手源码或记录，不要拿新笔记去互相印证。代码已经兜底的规则删掉，新模型本来就会做的规则也删掉。一小批确信靠谱的笔记，远胜过一大堆“好像对、又不太敢信”的存货。</p>
+
+        <p>不过清理也有风险，容易一不小心把真正有用的入口删断了。所以我留了一套回归测试：28 道有标准答案的问题，每次只给一个全新的 AI 看总索引，看它能不能精准翻出对应的笔记。上一次全量整理前后各跑了一遍，都是 28 题全中。毕竟，找不到的资产，跟没有一样。</p>
+
+        <h2>先量再改，多数“好点子”其实该砍掉</h2>
+
+        <p>工具最怕跑崩一次就推倒重来，那样永远稳定不下来。想优化之前，一定先拿数据量一量——很多听起来顺理成章的省钱妙招，真测起来完全不是那回事：</p>
+
+        <ul>
+          <li>直觉上，把提示词写短一点应该能省不少开销。结果我量了六次代码评审，提示词本身连 3% 的成本都不到，42% 全花在模型的思考过程里。</li>
+          <li>听起来把好几个问题打包扔给同一个评审，比拆开问划算。拿历史日志回放一算，反而更贵——因为对话越拖越长，后面每一步都得把前面的长上下文重新读一遍。</li>
+        </ul>
+
+        <p>这两个想法最后都没改，而且把测出来的原因明明白白记了下来，免得以后脑子一热又去踩同一遍坑。很多时候，“查了一圈，这次不用改”反而是个好结果。</p>
+
+        <p>同一份记录还能拿来校准质量。里面记了 13 个早期评审漏掉的真问题，顺着日志往回翻，大部分漏网之鱼栽在同一个原因上：其实已经看到出问题的那几行代码了，只是随口判了一句“没关系”。光靠感觉改提示词，很难发现这种毛病。</p>
+
+        <h2>最后留在人手里的东西</h2>
+
+        <p>上面这套循环，大部分活其实已经可以交给 AI 自己跑了。但有三件事一直留在我自己手里：定目标和质量底线；任何要放宽安全检查的改动必须经过我；最终提交代码和对外发送由我拍板。</p>
+
+        <figure>
+          <img src="/images/digital-assets/03-maintenance-and-human.jpg" alt="资产需要保养，人守住三件事" loading="lazy">
+          <figcaption>图 3：一边给资产做减法，一边把标准和边界留在人手里</figcaption>
+        </figure>
+
+        <p>我自己的时间复利，其实也发生在这里。每写清楚一个决定以及背后的理由，以后就少做一次重复判断。慢慢地，人花在“一遍遍交代怎么做”上的时间越来越少，更多精力腾出来，用在“立标准”上。</p>
+
+        <h2>如果想动手，从哪开始</h2>
+
+        <p>不需要一上来就搭什么大系统，挑一件你每周都要做的重复事就够了：</p>
+
+        <ol>
+          <li>把你的做法用纯文本写下来，放进版本管理，让 AI 照着跑。</li>
+          <li>每次改它的错，别只改当次结果，顺手把文档也改了。</li>
+          <li>把不需要动脑判断的固定步骤抽成脚本，给脚本配上测试。</li>
+          <li>记下每次跑的情况：花了多少成本、哪里失败、你手动改了什么。</li>
+          <li>跑满十次，翻一遍记录，只改重复出现最多的那一个毛病。</li>
+          <li>每个月做一次清理，把已经过时的东西果断删掉。</li>
+        </ol>
+
+        <p>我也是从今年四月份的第一笔提交开始的。八个月过去，不知不觉攒了大约 60 篇笔记、28 个工具和 500 多个测试。说实话，我拿不出一条漂亮的增长曲线——真正开始系统记账也就是这个月的事，好几个改进也就刚跑了几天。</p>
+
+        <p>但有一点感受很实在：现在每次接新活，不再是从零开始，而是踩在以前攒下的东西往上走。明年模型肯定还会再换一茬，但这些东西，全都会留在那儿，等着下一个模型接手。</p>
+      </div>
+
+      <footer class="article-end">
+        <span>© 2017–2026 红桃六</span>
+        <span>
+          <a href="/">返回首页</a> · <a href="/archives/">查看全部归档</a>
+        </span>
+      </footer>
+    </article>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览">
+    <img id="lightbox-img" src="" alt="">
+  </div>
+
+  <script>
+    (function () {
+      var overlay = document.getElementById('lightbox');
+      var preview = document.getElementById('lightbox-img');
+      var imgs = document.querySelectorAll('.article-body figure img');
+
+      function close() {
+        overlay.classList.remove('open');
+        preview.src = '';
+      }
+
+      for (var i = 0; i < imgs.length; i++) {
+        imgs[i].addEventListener('click', function () {
+          preview.src = this.src;
+          preview.alt = this.alt;
+          overlay.classList.add('open');
+        });
+      }
+
+      overlay.addEventListener('click', close);
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') close();
+      });
+    })();
+  </script>
+</body>
+</html>
